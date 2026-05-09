@@ -523,9 +523,9 @@ class GraphVisualizer:
             result = row[-1]
 
             if self.tr("best") in result:
-                color = (0.6, 1.0, 0.6, 0.45)   # transparent green
+                color = (0.6, 1.0, 0.6, 0.45) 
             else:
-                color = (1.0, 0.6, 0.6, 0.45)   # transparent red
+                color = (1.0, 0.6, 0.6, 0.45)  
 
             for col_index in range(len(row)):
                 table[(row_index, col_index)].set_facecolor(color)
