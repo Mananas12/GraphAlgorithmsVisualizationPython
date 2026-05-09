@@ -42,11 +42,11 @@ class GraphVisualizer:
         self.drag_threshold = 0.08
 
         self._is_rebuilding = False
-        self.add_panel(0.03, 0.10, 0.18, 0.78)   # left controls
-        self.add_panel(0.26, 0.10, 0.2, 0.76)   # graph area
-        self.add_panel(0.52, 0.66, 0.47, 0.25)   # top right controls
-        self.add_panel(0.52, 0.37, 0.47, 0.23)   # table area
-        self.add_panel(0.52, 0.09, 0.47, 0.23)   # text / comparison area
+        self.add_panel(0.03, 0.10, 0.18, 0.78)   
+        self.add_panel(0.26, 0.10, 0.2, 0.76) 
+        self.add_panel(0.52, 0.66, 0.47, 0.25)  
+        self.add_panel(0.52, 0.37, 0.47, 0.23)  
+        self.add_panel(0.52, 0.09, 0.47, 0.23)  
         
         self.create_controls()
 
